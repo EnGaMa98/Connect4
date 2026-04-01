@@ -1,0 +1,43 @@
+:root {
+  --player-color: #e74c3c;
+  --player-glow: rgba(231, 76, 60, 0.4);
+  --machine-color: #f1c40f;
+  --machine-glow: rgba(241, 196, 15, 0.4);
+  --board-color: #2c3e80;
+  --board-shadow: #1a2550;
+  --bg-gradient-start: #0f0c29;
+  --bg-gradient-mid: #302b63;
+  --bg-gradient-end: #24243e;
+  --cell-bg: #1a1a2e;
+  --text-primary: #ecf0f1;
+  --text-secondary: #bdc3c7;
+  --accent: #3498db;
+  --win-color: #2ecc71;
+  --lose-color: #e74c3c;
+
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    var(--bg-gradient-start),
+    var(--bg-gradient-mid),
+    var(--bg-gradient-end)
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#root {
+  width: 100%;
+}
